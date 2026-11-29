@@ -53,4 +53,12 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
