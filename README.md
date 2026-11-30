@@ -7,6 +7,7 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0001-two-sum) |
+| [1357-apply-discount-every-n-orders](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1357-apply-discount-every-n-orders) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -32,6 +33,7 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0001-two-sum) |
+| [1357-apply-discount-every-n-orders](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1357-apply-discount-every-n-orders) |
 ## Simulation
 |  |
 | ------- |
@@ -61,4 +63,8 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2076-process-restricted-friend-requests) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
