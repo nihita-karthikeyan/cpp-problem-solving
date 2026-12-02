@@ -7,6 +7,7 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1357-apply-discount-every-n-orders) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -35,6 +36,7 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1357-apply-discount-every-n-orders) |
 ## Simulation
 |  |
@@ -52,6 +54,7 @@ C++ solutions and problem-solving practice across
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -60,6 +63,7 @@ C++ solutions and problem-solving practice across
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -93,4 +97,16 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1201-ugly-number-iii) |
+## String
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
