@@ -9,6 +9,7 @@ C++ solutions and problem-solving practice across
 | [0001-two-sum](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1357-apply-discount-every-n-orders) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -70,6 +71,7 @@ C++ solutions and problem-solving practice across
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
 ## Design
 |  |
 | ------- |
@@ -108,6 +110,7 @@ C++ solutions and problem-solving practice across
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -125,4 +128,16 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3884-first-matching-character-from-both-ends) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
