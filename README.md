@@ -17,6 +17,7 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0009-palindrome-number) |
+| [0672-bulb-switcher-ii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -108,12 +109,14 @@ C++ solutions and problem-solving practice across
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Topological Sort
@@ -140,4 +143,8 @@ C++ solutions and problem-solving practice across
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/nihita-karthikeyan/cpp-problem-solving/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
